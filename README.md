@@ -1,19 +1,15 @@
-# HoloMesh | Decentralized Infrastructure
-> A Vitarn-HQ Project Factory Production
+# HoloMesh — Vitharn Labs prototype
 
-![Networking Dashboard](https://img.shields.io/badge/UI-Cyber_Dark_Pro-blue)
-![P2P](https://img.shields.io/badge/Tech-Mesh_Networking-indigo)
-![Project Type](https://img.shields.io/badge/Category-Infrastructure-green)
+> Network UI mock. This is not a production service.
 
-## 🌟 Introduction
-HoloMesh is a high-performance simulation platform for decentralized communication. It visualizes the resilience and efficiency of mesh networks, providing a professional-grade dashboard for monitoring P2P data relay and node connectivity.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/`: Interactive mesh visualizer (React).
-- `docs/`: Technical specifications and decentralized networking reports.
+```sh
+cd code
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the visualizer: `cd code && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
